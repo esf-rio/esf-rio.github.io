@@ -43,6 +43,7 @@
                   </a>
                   <ul class="dropdown-menu">
                     <li><a class="dropdown-item link-success" href="#/prover/edition/1">Edição 1</a></li>
+                    <li><a class="dropdown-item link-success" href="#/prover/edition/2">Edição 2</a></li>
                   </ul>
                 </div>
               </li>
