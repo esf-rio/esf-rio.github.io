@@ -14,6 +14,7 @@ import FAQ from './components/FAQ.vue'
 import Contact from './components/Contact.vue'
 import Donate from './components/Donate.vue'
 import ProverEdition1  from './components/ProverEdition1.vue'
+import ProverEdition2  from './components/ProverEdition2.vue'
 
 const routes: Record<string, Component> = {
   '/': About,
@@ -28,6 +29,7 @@ const routes: Record<string, Component> = {
   '/faq': FAQ,
   '/contact': Contact,
   '/prover/edition/1': ProverEdition1,
+  '/prover/edition/2': ProverEdition2,
 }
 
 const currentPath = ref(window.location.hash)
